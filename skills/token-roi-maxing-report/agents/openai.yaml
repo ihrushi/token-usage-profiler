@@ -1,0 +1,4 @@
+interface:
+  display_name: "Token-ROI-Maxing-Report"
+  short_description: "Build Codex token ROI dashboards"
+  default_prompt: "Use $token-roi-maxing-report to refresh the Operational Efficiency of My FY27 Codex Projects dashboard."
